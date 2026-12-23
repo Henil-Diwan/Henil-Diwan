@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi! Im currently a Computer Science student at VIT Vellore, and a Data Science online degree student at IIT Madras. Im a motivated and detail-oriented student with practical experience in data analytics, AI, and software development, driven to apply<br>technical and problem-solving skills to create innovative, real-world solutions.
+Hi! Im currently an M.S. Computer Science student at UCLA. I recently graduated with a B.Tech. in Computer Science and Engineering from VIT Vellore, which I completed alongside a B.Sc. in Programming and Data Science from IIT Madras. Im a motivated and detail-oriented student with practical experience in data analytics, AI, and software development, driven to apply<br>technical and problem-solving skills to create innovative, real-world solutions.
 
 
 ## 🌐 Socials:
